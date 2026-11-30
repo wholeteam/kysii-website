@@ -1,0 +1,503 @@
+{
+ "account": "xsquadradio",
+ "profile": "https://www.mixcloud.com/xsquadradio/",
+ "exclude": [
+  "kysii-vs-everybody-a-discussion-on-my-containment"
+ ],
+ "mixes": [
+  {
+   "key": "/xsquadradio/when-music-was-music-old-school-hip-hop-rb-afrobeats-mix-by-kysii/",
+   "name": "When Music Was Music | Old School Hip Hop, R&B & Afrobeats Mix by Kysii",
+   "date": "2026-11-27",
+   "minutes": 112,
+   "tags": [
+    "Old school hip hop",
+    "R&B",
+    "Afrobeats / Afropop",
+    "Hip Hop",
+    "Throwback"
+   ],
+   "art": "https://thumbnailer.mixcloud.com/unsafe/300x300/extaudio/f/3/7/a/ed32-99fa-48b7-be6a-4b7c132e94ed"
+  },
+  {
+   "key": "/xsquadradio/the-south-still-got-something-to-say/",
+   "name": "The South Still Got Something To Say | Southern Hip Hop Classics by Kysii",
+   "date": "2026-08-29",
+   "minutes": 59,
+   "tags": [
+    "Down South Rap",
+    "Rap",
+    "Southern hip hop",
+    "Dirty South",
+    "Old School"
+   ],
+   "art": "https://thumbnailer.mixcloud.com/unsafe/300x300/extaudio/5/a/c/e/705b-4b12-4a64-9ff8-91fbd5acc98d"
+  },
+  {
+   "key": "/xsquadradio/rb-and-hiphop-get-up-and-dance-spring-mix/",
+   "name": "R&B and Hiphop Get Up and Dance Spring Mix",
+   "date": "2026-03-07",
+   "minutes": 33,
+   "tags": [
+    "Hip Hop",
+    "R&B",
+    "Afrobeat"
+   ],
+   "art": ""
+  },
+  {
+   "key": "/xsquadradio/lets-bring-em-back-to-the-dance-floor-w-afrobeats-and-more/",
+   "name": "Let's Bring Em Back To The Dance Floor w/ Afrobeats and More!",
+   "date": "2026-02-20",
+   "minutes": 82,
+   "tags": [
+    "Afrobeat",
+    "Hip Hop",
+    "R&B"
+   ],
+   "art": ""
+  },
+  {
+   "key": "/xsquadradio/f-that-its-a-party-afrobeats-hiphop-and-rb-mix/",
+   "name": "F That Its A Party! - Afrobeats, Hiphop and R&B Mix",
+   "date": "2026-01-03",
+   "minutes": 70,
+   "tags": [
+    "Afrobeat",
+    "Hip Hop",
+    "R&B",
+    "Old school hip hop"
+   ],
+   "art": ""
+  },
+  {
+   "key": "/xsquadradio/slow-it-down-pt-2-with-the-classics-slow-jams/",
+   "name": "Slow It Down Pt 2 With The Classics Slow Jams",
+   "date": "2025-12-03",
+   "minutes": 88,
+   "tags": [
+    "Slow Jams",
+    "R&B",
+    "Soul"
+   ],
+   "art": ""
+  },
+  {
+   "key": "/xsquadradio/lets-take-it-down-south-classic-down-south-vibes/",
+   "name": "The South Got Something To Say Vol 1 - Classic Down South Vibes",
+   "date": "2025-11-07",
+   "minutes": 65,
+   "tags": [
+    "Down south",
+    "Rap"
+   ],
+   "art": ""
+  },
+  {
+   "key": "/xsquadradio/i-just-wanna-feel-good-soul-hiphop-rnb-vibes/",
+   "name": "I Just Wanna Feel Good - Soul Hiphop & RnB Vibes",
+   "date": "2025-11-02",
+   "minutes": 61,
+   "tags": [
+    "Hip Hop",
+    "Soul",
+    "Neo soul",
+    "Hip hop soul",
+    "R&B"
+   ],
+   "art": ""
+  },
+  {
+   "key": "/xsquadradio/lets-slow-jam-again-ask-her-to-dance/",
+   "name": "The Slow Jam Mix - R&B Hits",
+   "date": "2025-10-06",
+   "minutes": 71,
+   "tags": [
+    "R&B",
+    "Slow jams",
+    "Soul Music"
+   ],
+   "art": ""
+  },
+  {
+   "key": "/xsquadradio/soul-in-the-hole-the-path-to-the-funk/",
+   "name": "Soul In The Hole - The Path To The Funk",
+   "date": "2025-09-24",
+   "minutes": 75,
+   "tags": [
+    "Funk",
+    "Old School R&B",
+    "Dance"
+   ],
+   "art": ""
+  },
+  {
+   "key": "/xsquadradio/beat-this-breakdance-battle-mix/",
+   "name": "Beat This! Breakdance Battle Mix",
+   "date": "2025-09-09",
+   "minutes": 44,
+   "tags": [
+    "Hip Hop",
+    "Old school hip hop"
+   ],
+   "art": ""
+  },
+  {
+   "key": "/xsquadradio/the-soul-runs-deep/",
+   "name": "The Soul Runs Deep",
+   "date": "2025-09-01",
+   "minutes": 91,
+   "tags": [
+    "Soul",
+    "R&B",
+    "Neo soul",
+    "Hip hop soul"
+   ],
+   "art": ""
+  },
+  {
+   "key": "/xsquadradio/classic-soulful-old-school-grooves/",
+   "name": "Classic Soulful Old School Grooves",
+   "date": "2025-08-17",
+   "minutes": 53,
+   "tags": [
+    "R&B",
+    "Soul"
+   ],
+   "art": ""
+  },
+  {
+   "key": "/xsquadradio/in-my-hiphop-bag-true-old-school-hiphop/",
+   "name": "In My Hiphop Bag - True Old School Hiphop",
+   "date": "2025-08-03",
+   "minutes": 74,
+   "tags": [
+    "Hip Hop",
+    "Old school hip hop"
+   ],
+   "art": ""
+  },
+  {
+   "key": "/xsquadradio/old-school-classic-rb-kickback-grooves/",
+   "name": "Old School Classic R&B Kickback Grooves",
+   "date": "2024-06-10",
+   "minutes": 66,
+   "tags": [
+    "R&B",
+    "Old School",
+    "Funk"
+   ],
+   "art": ""
+  },
+  {
+   "key": "/xsquadradio/the-old-school-beatdown-the-block/",
+   "name": "The Old School Beatdown The Block",
+   "date": "2024-05-30",
+   "minutes": 46,
+   "tags": [
+    "Hip Hop",
+    "Old school hip hop",
+    "Old School"
+   ],
+   "art": ""
+  },
+  {
+   "key": "/xsquadradio/the-30-minute-old-school-grooves-mix/",
+   "name": "The 30 Minute Old School Grooves Mix",
+   "date": "2024-05-26",
+   "minutes": 36,
+   "tags": [
+    "R&B",
+    "Soul",
+    "Funk",
+    "New jack swing"
+   ],
+   "art": ""
+  },
+  {
+   "key": "/xsquadradio/classic-vibes-a-trip-down-memory-lane-rap-rb-and-down-south/",
+   "name": "Classic Vibes - A Trip Down Memory Lane Rap, R&B and Down South",
+   "date": "2024-03-10",
+   "minutes": 94,
+   "tags": [
+    "Rap",
+    "Down south",
+    "R&B"
+   ],
+   "art": ""
+  },
+  {
+   "key": "/xsquadradio/brang-em-back-2-the-dance-floor/",
+   "name": "Let's Bring Em Back To The Dance Floor w/ Afrobeats and More! (2023)",
+   "date": "2023-12-29",
+   "minutes": 54,
+   "tags": [
+    "R&B",
+    "Hip Hop",
+    "Afrobeat",
+    "Party Mix"
+   ],
+   "art": "https://thumbnailer.mixcloud.com/unsafe/300x300/extaudio/e/e/2/c/1f2c-a19a-4324-a5f7-6fa1c27fef14"
+  },
+  {
+   "key": "/xsquadradio/lets-close-out-2023-classic-hiphop-mix/",
+   "name": "Let's Close Out 2023 Classic Hiphop Mix",
+   "date": "2023-12-23",
+   "minutes": 60,
+   "tags": [
+    "Hip Hop",
+    "Rap"
+   ],
+   "art": ""
+  },
+  {
+   "key": "/xsquadradio/classic-hiphop-lets-go-2023/",
+   "name": "Classic Hiphop Let's Go 2023",
+   "date": "2023-12-22",
+   "minutes": 74,
+   "tags": [
+    "Hip Hop",
+    "Rap"
+   ],
+   "art": ""
+  },
+  {
+   "key": "/xsquadradio/the-jammin-it-with-kysii-show-the-not-so-old-school-mix-vol-4/",
+   "name": "The Jammin' It With Kysii Show - The Not So Old School Mix Vol 4",
+   "date": "2023-07-09",
+   "minutes": 53,
+   "tags": [
+    "Hip Hop"
+   ],
+   "art": ""
+  },
+  {
+   "key": "/xsquadradio/the-jammin-it-with-kysii-show-thats-my-jam-2/",
+   "name": "The Jammin' It With Kysii Show - Thats My Jam 2",
+   "date": "2023-07-09",
+   "minutes": 89,
+   "tags": [
+    "Hip Hop"
+   ],
+   "art": ""
+  },
+  {
+   "key": "/xsquadradio/the-jammin-it-with-kysii-show-thats-my-jam-vol-1/",
+   "name": "The Jammin' It With Kysii Show - Thats My Jam Vol 1",
+   "date": "2023-07-09",
+   "minutes": 52,
+   "tags": [
+    "Hip Hop"
+   ],
+   "art": ""
+  },
+  {
+   "key": "/xsquadradio/jammin-it-with-kysii-random-friday-party-vibes/",
+   "name": "Jammin' It With Kysii - Random Friday Party Vibes",
+   "date": "2023-07-09",
+   "minutes": 161,
+   "tags": [
+    "R&B",
+    "Hip Hop"
+   ],
+   "art": ""
+  },
+  {
+   "key": "/xsquadradio/jammin-it-with-kysii-the-keygratest-slow-jams-vol-2/",
+   "name": "Jammin' It With Kysii - The KeyGratest Slow Jams vol 2",
+   "date": "2023-07-09",
+   "minutes": 92,
+   "tags": [
+    "Classic R&B",
+    "Slow jams"
+   ],
+   "art": ""
+  },
+  {
+   "key": "/xsquadradio/jammin-it-with-kysii-the-not-so-old-r-b-mix-vol-6/",
+   "name": "Jammin' It With Kysii - The Not So Old R & B Mix - Vol 6",
+   "date": "2023-07-09",
+   "minutes": 87,
+   "tags": [
+    "R&B"
+   ],
+   "art": ""
+  },
+  {
+   "key": "/xsquadradio/jammin-it-with-kysii-the-not-so-old-rb-mix-vol-4/",
+   "name": "Jammin' It With Kysii - The Not So Old R&B Mix Vol 4",
+   "date": "2023-07-09",
+   "minutes": 53,
+   "tags": [
+    "R&B",
+    "Hip Hop"
+   ],
+   "art": ""
+  },
+  {
+   "key": "/xsquadradio/jammin-it-with-kysii-old-school-bbq-mix/",
+   "name": "Jammin' It With Kysii - Old School BBQ Mix",
+   "date": "2023-07-09",
+   "minutes": 107,
+   "tags": [
+    "Old school hip hop"
+   ],
+   "art": ""
+  },
+  {
+   "key": "/xsquadradio/unknown-jammin-it-with-kysii-all-vibes-mix/",
+   "name": "Jammin' It With Kysii - All Vibes Mix",
+   "date": "2023-07-07",
+   "minutes": 75,
+   "tags": [
+    "Rap",
+    "Hiphop"
+   ],
+   "art": ""
+  },
+  {
+   "key": "/xsquadradio/unknown-jammin-it-with-kysii-sht-to-do-mix/",
+   "name": "Jammin' It With Kysii - Sht to Do Mix",
+   "date": "2023-07-07",
+   "minutes": 75,
+   "tags": [
+    "Rap",
+    "Hiphop"
+   ],
+   "art": ""
+  },
+  {
+   "key": "/xsquadradio/unknown-jammin-it-with-kysii-mixes-celebration/",
+   "name": "Jammin' It With Kysii - Mixes Celebration",
+   "date": "2023-07-07",
+   "minutes": 81,
+   "tags": [
+    "Hip Hop"
+   ],
+   "art": ""
+  },
+  {
+   "key": "/xsquadradio/unknown-jammin-it-with-kysii-steal-your-car-mix/",
+   "name": "Jammin' It With Kysii - Steal Your Car Mix",
+   "date": "2023-07-07",
+   "minutes": 52,
+   "tags": [
+    "Hiphop",
+    "R&B"
+   ],
+   "art": ""
+  },
+  {
+   "key": "/xsquadradio/unknown-jammin-it-with-kysii-a-random-weekend-mix/",
+   "name": "Jammin It With Kysii - A Random Weekend Mix",
+   "date": "2023-07-07",
+   "minutes": 67,
+   "tags": [
+    "Hip Hop",
+    "R&B"
+   ],
+   "art": ""
+  },
+  {
+   "key": "/xsquadradio/unknown-the-jammin-it-with-kysii-mix-winter-is-coming-pt-2/",
+   "name": "The Jammin' It With Kysii Mix - Winter is Coming Pt 2",
+   "date": "2022-12-03",
+   "minutes": 70,
+   "tags": [
+    "Hiphop",
+    "Oldschool"
+   ],
+   "art": "https://thumbnailer.mixcloud.com/unsafe/300x300/extaudio/0/d/0/6/31ba-19cf-4d99-87a9-88ecc3be2801"
+  },
+  {
+   "key": "/xsquadradio/the-jammin-it-with-kysii-show-winter-is-comin-pt-1/",
+   "name": "The Jammin It With Kysii Show - Winter Is Comin Pt 1",
+   "date": "2022-11-20",
+   "minutes": 82,
+   "tags": [
+    "Hip Hop"
+   ],
+   "art": ""
+  },
+  {
+   "key": "/xsquadradio/the-jammin-it-with-kysii-free-your-soul-p2-mix/",
+   "name": "The Jammin' It With Kysii - Free Your Soul p2 Mix",
+   "date": "2022-11-13",
+   "minutes": 60,
+   "tags": [
+    "Neo soul",
+    "Soul"
+   ],
+   "art": ""
+  },
+  {
+   "key": "/xsquadradio/the-kysii-celebration-pt-2/",
+   "name": "The Kysii Celebration Pt 2",
+   "date": "2021-01-07",
+   "minutes": 300,
+   "tags": [
+    "Hiphop",
+    "Mixtape",
+    "Rap",
+    "Soul"
+   ],
+   "art": "https://thumbnailer.mixcloud.com/unsafe/300x300/extaudio/2/2/5/d/b37e-b7d7-4f09-a19c-a87467407d52"
+  },
+  {
+   "key": "/xsquadradio/kysii-bday-celebration-mix-compilation-pt-1/",
+   "name": "Kysii Bday Celebration - Mix Compilation pt 1",
+   "date": "2021-01-07",
+   "minutes": 300,
+   "tags": [
+    "Hiphop",
+    "Mixtape"
+   ],
+   "art": "https://thumbnailer.mixcloud.com/unsafe/300x300/extaudio/6/8/6/5/f0e3-555b-457e-9b4b-d9b79f445ba0"
+  },
+  {
+   "key": "/xsquadradio/wxsqd-presents-kysii-go-hard-in-the-paint-old-school-mix/",
+   "name": "WXSQD Presents Kysii - Go Hard in the Paint Old School Mix",
+   "date": "2020-03-14",
+   "minutes": 137,
+   "tags": [
+    "Hiphop",
+    "Oldschool",
+    "Rap"
+   ],
+   "art": "https://thumbnailer.mixcloud.com/unsafe/300x300/extaudio/1/c/1/f/72a0-0e7f-4925-aa35-521de7f6cabf"
+  },
+  {
+   "key": "/xsquadradio/the-jammin-it-with-kysii-show-thats-my-jam-vol-2/",
+   "name": "The Jammin' It With Kysii Show - That's My Jam vol 2",
+   "date": "2019-09-16",
+   "minutes": 127,
+   "tags": [
+    "Hiphop",
+    "Rap"
+   ],
+   "art": "https://thumbnailer.mixcloud.com/unsafe/300x300/extaudio/a/6/1/1/807a-11a5-4ae9-a3b1-896d1e6cb99a"
+  },
+  {
+   "key": "/xsquadradio/saturday-night-vibes-hosted-by-jammin-it-with-kysii/",
+   "name": "Saturday Night Vibes hosted by Jammin' It With Kysii",
+   "date": "2019-09-08",
+   "minutes": 301,
+   "tags": [
+    "Hip Hop",
+    "R&B"
+   ],
+   "art": "https://thumbnailer.mixcloud.com/unsafe/300x300/extaudio/f/c/c/5/c2a8-7225-4454-8935-c40bed07769e"
+  },
+  {
+   "key": "/xsquadradio/new-music-friday-ft-jeezy-rapsody-and-missy-hosted-by-jammin-it-with-kysii/",
+   "name": "New Music Friday ft Jeezy, Rapsody and Missy hosted by Jammin' It With Kysii",
+   "date": "2019-08-23",
+   "minutes": 113,
+   "tags": [
+    "Hip Hop",
+    "Rap"
+   ],
+   "art": "https://thumbnailer.mixcloud.com/unsafe/300x300/extaudio/0/4/1/d/d576-90be-434e-9e44-238e0f8d8e9d"
+  }
+ ]
+}

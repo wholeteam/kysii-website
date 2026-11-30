@@ -14,7 +14,7 @@
 <meta property="og:url" content="https://kysii.com/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;800;900&family=Permanent+Marker&display=swap" rel="stylesheet">
 <style>
 /* VOICE: confident, down to earth, a little loud — "your guy, Kysii"
    IDEA: a broadcaster's channel page — vertical clips + on-air card
@@ -146,6 +146,62 @@ dialog#player .ext{position:absolute;left:10px;top:10px;z-index:2;background:rgb
 .pod li b{flex:none;min-width:7em;color:var(--silver)}
 .pod .cta{display:flex;gap:12px;flex-wrap:wrap}
 @media(max-width:860px){.pod .wrap{grid-template-columns:minmax(0,1fr)}.pod .art{max-width:380px}}
+
+/* ---------- the deck ---------- */
+.deck{background:linear-gradient(180deg,#d9dbe0,#b9bcc3 55%,#cfd1d6);color:#0e0e10;position:relative}
+.deck::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(255,255,255,.16) 0 1px,transparent 1px 3px);pointer-events:none}
+.deck .wrap{position:relative}
+.deck .lede{color:#3a3b41}
+.deckgrid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(20px,3vw,36px);align-items:start}
+.unit{background:linear-gradient(180deg,#26262b,#101013);border-radius:22px;padding:clamp(16px,2.4vw,26px);box-shadow:0 30px 60px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.08);color:#e9eaee}
+.brand{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px 12px;font-size:13px;font-weight:700;color:#9a9ca4;margin-bottom:12px}
+.brand b{color:#fff;font-weight:900;font-size:15px}.brand b i{font-style:normal;color:var(--red)}
+.window{background:#050506;border-radius:14px;padding:clamp(10px,2vw,18px);box-shadow:inset 0 0 0 2px #2c2c33,inset 0 10px 30px rgba(0,0,0,.8)}
+.tape{position:relative;aspect-ratio:1.6/1;border-radius:12px;background:linear-gradient(180deg,#2b2b31,#17171b);box-shadow:inset 0 0 0 2px #3a3a42}
+.tape svg{position:absolute;inset:0;width:100%;height:100%}
+.label{position:absolute;left:6%;right:6%;top:7%;height:34%;background:#f4f1e8;border-radius:6px;padding:6px 12px;color:#111;overflow:hidden;box-shadow:inset 0 -6px 0 var(--red)}
+.label .lt{font:400 clamp(15px,2.1vw,22px)/1.15 "Permanent Marker",Archivo,cursive;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.label .ls{font-size:12px;font-weight:700;color:#55565c;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.spool{transform-box:fill-box;transform-origin:center}
+.playing .spool{animation:spin 2.2s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.readout{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:14px 0 10px;flex-wrap:wrap}
+.lcd{font:700 15px/1 ui-monospace,Menlo,Consolas,monospace;color:#ff5a5f;background:#1a0607;border:1px solid #3b0d10;padding:8px 12px;border-radius:8px;letter-spacing:.06em;font-variant-numeric:tabular-nums}
+.status{font-size:13px;color:#a6a8b0}
+.vus{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.vu{position:relative;height:64px;border-radius:10px;background:linear-gradient(180deg,#fbf6e6,#e9e1c7);overflow:hidden;box-shadow:inset 0 0 0 2px #3a3a42}
+.vu svg{position:absolute;inset:0;width:100%;height:100%}
+.vu .ndl{position:absolute;left:50%;bottom:-18px;width:2px;height:70px;background:#111;transform-origin:50% 100%;transform:rotate(-45deg);transition:transform .08s linear}
+.vu span{position:absolute;left:8px;bottom:4px;font-size:11px;font-weight:800;color:#55565c}
+.keys{display:grid;grid-template-columns:1fr 1.4fr 1fr;gap:8px;margin-top:14px}
+.keys button{min-height:54px;border:0;border-radius:10px;background:linear-gradient(180deg,#e9eaee,#a9acb4);color:#0b0b0d;font:800 15px Archivo;cursor:pointer;box-shadow:0 4px 0 #6d7078,inset 0 1px 0 #fff;display:flex;align-items:center;justify-content:center;gap:8px}
+.keys button:active{transform:translateY(3px);box-shadow:0 1px 0 #6d7078}
+.keys .pp{background:linear-gradient(180deg,#ff3b40,#b20f14);color:#fff;box-shadow:0 4px 0 #6f080b,inset 0 1px 0 rgba(255,255,255,.35)}
+.keys svg{width:18px;height:18px}
+.mcw{margin-top:14px;border-radius:10px;overflow:hidden;min-height:60px;background:#1a1a1f;display:grid;place-items:center;font-size:13px;color:#8d9098}
+.mcw iframe{display:block;width:100%;height:60px;border:0}
+.crate{background:rgba(255,255,255,.55);border:1px solid rgba(0,0,0,.08);border-radius:22px;padding:clamp(14px,2vw,20px);backdrop-filter:blur(4px)}
+.crate h3{margin:0 0 10px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.chips button{font:700 14px Archivo;min-height:40px;padding:0 14px;border-radius:999px;border:1.5px solid #0b0b0d;background:transparent;color:#0b0b0d;cursor:pointer}
+.chips button[aria-pressed=true]{background:#0b0b0d;color:#fff}
+.list{list-style:none;margin:0;padding:0;max-height:520px;overflow:auto;display:grid;gap:6px;padding-right:4px}
+.list button{width:100%;display:grid;grid-template-columns:48px minmax(0,1fr) auto;gap:12px;align-items:center;text-align:left;padding:8px;border:0;border-radius:12px;background:#fff;color:#0e0e10;cursor:pointer;font:inherit;box-shadow:0 1px 0 rgba(0,0,0,.06)}
+.list button:hover{outline:2px solid var(--red)}
+.list button[aria-current=true]{background:#0b0b0d;color:#fff}
+.list .sp{width:48px;height:48px;border-radius:8px;background:linear-gradient(160deg,#d7141a,#0b0b0d) center/cover;display:grid;place-items:center;color:#fff;font:400 13px "Permanent Marker",cursive}
+.list b{display:block;font-size:15px;line-height:1.25;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.list small{font-size:13px;color:#6b6d74}.list button[aria-current=true] small{color:#b9bbc2}
+.list .len{font-size:13px;font-weight:700;white-space:nowrap}
+.dock{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:30;width:min(560px,calc(100% - 24px));display:grid;grid-template-columns:44px minmax(0,1fr) auto auto;gap:10px;align-items:center;padding:8px 10px;border-radius:16px;background:rgba(11,11,13,.95);color:#fff;box-shadow:0 20px 40px rgba(0,0,0,.4);border:1px solid #2a2a30}
+.dock[hidden]{display:none}
+.dock .sp{width:44px;height:44px;border-radius:8px;background:linear-gradient(160deg,#d7141a,#0b0b0d) center/cover}
+.dock b{font-size:14px;display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.dock small{font-size:12px;color:#a6a8b0}
+.dock button,.dock a{min-width:44px;min-height:44px;border:0;border-radius:10px;background:#1e1e23;color:#fff;cursor:pointer;display:grid;place-items:center;text-decoration:none;font-size:13px;font-weight:700;padding:0 10px}
+.dock .dpp{background:var(--red)}
+.dock svg{width:18px;height:18px}
+@media(max-width:900px){.deckgrid{grid-template-columns:minmax(0,1fr)}.list{max-height:420px}}
+@media(prefers-reduced-motion:reduce){.playing .spool{animation:none}}
 .press{background:var(--alt);border-block:1px solid var(--line);padding:28px max(5vw,16px)}
 .press .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:14px 36px;justify-content:center}
 .press small{font-weight:700;color:var(--mute);font-size:14px}
@@ -202,6 +258,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
  <a class="logo" href="#top">KYSII<i>.</i></a>
  <ul>
   <li><a href="#shorts">Shorts</a></li>
+  <li><a href="#deck">Mixes</a></li>
   <li><a href="#podcast">Podcast</a></li>
   <li><a href="#about">About</a></li>
   <li><a href="#ventures">Ventures</a></li>
@@ -251,6 +308,49 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
  </div>
  <div class="igrid" id="igrid"></div>
  <p class="follow"><a class="btn solid" href="https://www.instagram.com/kickinitwithkysii/">Follow @kickinitwithkysii</a></p>
+</div></section>
+
+<section class="band deck" id="deck"><div class="wrap">
+ <div class="head"><div>
+  <h2>The Deck.</h2>
+  <p class="lede">Mixes from Jammin' It With Kysii — old school hip-hop, R&amp;B, slow jams, soul, Afrobeats and down-south classics. Pick a tape from the crate and press play. When one ends, the next one rolls on.</p>
+ </div></div>
+ <div class="deckgrid">
+  <div class="unit" id="unit">
+   <div class="brand"><b>KYSII<i>.</i> STEREO CASSETTE DECK</b><span>AUTO-REVERSE · DOLBY NR</span></div>
+   <div class="window">
+    <div class="tape">
+     <svg viewBox="0 0 320 200" aria-hidden="true">
+      <rect x="62" y="96" width="196" height="62" rx="31" fill="#0b0b0d" stroke="#3a3a42"/>
+      <rect x="120" y="112" width="80" height="30" rx="4" fill="#26160b" opacity=".9"/>
+      <g class="spool" id="rl"><circle cx="100" cy="127" r="24" fill="#f4f1e8"/><circle cx="100" cy="127" r="9" fill="#0b0b0d"/><g fill="#0b0b0d"><rect x="97" y="106" width="6" height="12"/><rect x="97" y="136" width="6" height="12"/><rect x="79" y="124" width="12" height="6"/><rect x="109" y="124" width="12" height="6"/></g></g>
+      <g class="spool" id="rr"><circle cx="220" cy="127" r="24" fill="#f4f1e8"/><circle cx="220" cy="127" r="9" fill="#0b0b0d"/><g fill="#0b0b0d"><rect x="217" y="106" width="6" height="12"/><rect x="217" y="136" width="6" height="12"/><rect x="199" y="124" width="12" height="6"/><rect x="229" y="124" width="12" height="6"/></g></g>
+      <path d="M96 196 L110 170 H210 L224 196 Z" fill="#202026" stroke="#3a3a42"/>
+      <circle cx="128" cy="184" r="4" fill="#050506"/><circle cx="192" cy="184" r="4" fill="#050506"/>
+      <circle cx="16" cy="16" r="4" fill="#3a3a42"/><circle cx="304" cy="16" r="4" fill="#3a3a42"/><circle cx="16" cy="184" r="4" fill="#3a3a42"/><circle cx="304" cy="184" r="4" fill="#3a3a42"/>
+     </svg>
+     <div class="label"><div class="lt" id="lt">Loading the crate…</div><div class="ls" id="ls">Jammin' It With Kysii</div></div>
+    </div>
+   </div>
+   <div class="readout"><span class="lcd" id="lcd">00:00 / 00:00</span><span class="status" id="st" role="status">Insert a tape</span></div>
+   <div class="vus" aria-hidden="true">
+    <div class="vu"><svg viewBox="0 0 200 64"><path d="M30 58 A80 80 0 0 1 170 58" fill="none" stroke="#111" stroke-width="1.5"/><path d="M135 34 A80 80 0 0 1 170 58" fill="none" stroke="#d7141a" stroke-width="5"/></svg><div class="ndl" id="nl"></div><span>L · KYSII LEVEL</span></div>
+    <div class="vu"><svg viewBox="0 0 200 64"><path d="M30 58 A80 80 0 0 1 170 58" fill="none" stroke="#111" stroke-width="1.5"/><path d="M135 34 A80 80 0 0 1 170 58" fill="none" stroke="#d7141a" stroke-width="5"/></svg><div class="ndl" id="nr"></div><span>R · KYSII LEVEL</span></div>
+   </div>
+   <div class="keys">
+    <button type="button" id="prev" aria-label="Previous tape"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 5h2v14H6zM20 5v14L9 12z"/></svg>Prev</button>
+    <button type="button" class="pp" id="pp" aria-label="Play"><svg viewBox="0 0 24 24" fill="currentColor" id="ppi"><path d="M7 5v14l12-7z"/></svg><span id="ppt">Play</span></button>
+    <button type="button" id="next" aria-label="Next tape">Next<svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 5h2v14h-2zM4 5v14l11-7z"/></svg></button>
+   </div>
+   <div class="mcw" id="mcw">The Mixcloud player loads when you press play</div>
+  </div>
+  <div class="crate">
+   <h3>The crate</h3>
+   <div class="chips" id="chips" role="group" aria-label="Filter mixes"></div>
+   <ul class="list" id="list"></ul>
+   <p class="follow" style="margin-top:14px"><a class="btn" href="https://www.mixcloud.com/xsquadradio/">More on Mixcloud</a></p>
+  </div>
+ </div>
 </div></section>
 
 <section class="band dark onair" id="radio"><div class="wrap">
@@ -362,6 +462,8 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 
 <dialog id="player" aria-label="Video player"><button class="x" type="button" aria-label="Close">×</button><a class="ext" id="ext" href="#">Open on YouTube</a><iframe id="pf" title="YouTube Short" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></dialog>
 
+<div class="dock" id="dock" hidden><span class="sp" id="dsp"></span><div><b id="dt">—</b><small>Now playing on The Deck</small></div><button type="button" class="dpp" id="dpp" aria-label="Pause"><svg viewBox="0 0 24 24" fill="currentColor" id="dppi"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg></button><a href="#deck" aria-label="Back to the deck">Deck</a></div>
+
 <footer><div class="wrap">
  <span>© <span id="yr"></span> Kysii Ingram · Real talk with your guy.</span>
  <a href="https://xsquadradio.com">xsquadradio.com</a>
@@ -428,6 +530,65 @@ document.getElementById('socials').innerHTML=so.map(s=>`<a href="${s.u}">${ic[s.
 const hook=(fid,oid)=>document.getElementById(fid).addEventListener('submit',e=>{e.preventDefault();const f=e.target;
  if(!f.checkValidity()){f.reportValidity();return}document.getElementById(oid).style.display='block';f.reset()});
 hook('f','ok');hook('mf','mok');
+
+/* ---------- the deck ---------- */
+{
+const MC='xsquadradio', SKIP=/DGratest|Wait A Minute|djbing|Vintage ?City|Gudio|Gothic|21 and|News of|Testing|X Squad Radio Live|Love Jones|discussion|Griner|Working Remotely|Switching into|Sweetbeat|Kemi|What The F|Mo-Fish|Lo's Bday|Unknown - Friday|Kickin' It With/i;
+const G=[['all','All'],['hip','Hip-hop'],['rnb','R&B & slow jams'],['soul','Soul & funk'],['afro','Afrobeats'],['south','Down south']];
+const cat=m=>{const t=(m.name+' '+m.tags.join(' ')).toLowerCase(),c=[];
+ if(/hip ?hop|rap|old ?school hip|breakdance/.test(t))c.push('hip');if(/r ?& ?b|rnb|slow jam|randb/.test(t))c.push('rnb');
+ if(/soul|funk|groove/.test(t))c.push('soul');if(/afro/.test(t))c.push('afro');if(/south/.test(t))c.push('south');return c};
+const clean=n=>{let t=n.replace(/\s+/g,' ').trim();t=t.replace(/^(The )?Jammin'? It With Kysii( Show| Mix)?\s*-\s*(-\s*)?/i,'').replace(/\s*\|.*by Kysii$/i,'').replace(/\s*by Kysii$/i,'');return t||n};
+const sub=m=>{const p=m.name.split('|')[1];return p?p.replace(/by Kysii/i,'').trim():''};
+const len=min=>min>=60?`${Math.floor(min/60)}h ${String(min%60).padStart(2,'0')}m`:`${min}m`;
+const ts=s=>{s=Math.max(0,Math.floor(s||0));const h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=s%60;return(h?h+':'+String(m).padStart(2,'0'):String(m).padStart(2,'0'))+':'+String(x).padStart(2,'0')};
+let mixes=[],view=[],cur=-1,filter='all',widget=null,iframe=null,playing=false,loadingKey=null;
+const $=id=>document.getElementById(id);
+const unit=$('unit'),list=$('list'),dock=$('dock');
+const setPlay=p=>{playing=p;unit.classList.toggle('playing',p);
+ $('ppi').innerHTML=p?'<path d="M6 5h4v14H6zm8 0h4v14h-4z"/>':'<path d="M7 5v14l12-7z"/>';$('ppt').textContent=p?'Pause':'Play';$('pp').setAttribute('aria-label',p?'Pause':'Play');
+ $('dppi').innerHTML=$('ppi').innerHTML;$('dpp').setAttribute('aria-label',p?'Pause':'Play');$('st').textContent=p?'Playing':(cur<0?'Insert a tape':'Paused');updDock()};
+const showTape=i=>{const m=mixes[i];if(!m)return;$('lt').textContent=clean(m.name);$('ls').textContent=[sub(m)||"Jammin' It With Kysii",m.date.slice(0,4),len(m.minutes)].join(' · ');
+ $('dt').textContent=clean(m.name);$('dsp').style.backgroundImage=m.art?`url("${m.art}")`:'';
+ list.querySelectorAll('button').forEach(b=>b.setAttribute('aria-current',String(+b.dataset.i===i)))};
+const draw=()=>{view=mixes.map((m,i)=>i).filter(i=>filter==='all'||mixes[i].cats.includes(filter));
+ list.innerHTML=view.map(i=>{const m=mixes[i];return`<li><button type="button" data-i="${i}" aria-current="${i===cur}"><span class="sp"${m.art?` style="background-image:url('${m.art}')"`:''}>${m.art?'':'K.'}</span><span><b>${esc(clean(m.name))}</b><small>${m.date.slice(0,4)}${m.tags[0]?' · '+esc(m.tags.slice(0,2).join(', ')):''}</small></span><span class="len">${len(m.minutes)}</span></button></li>`}).join('')||'<li class="note">No tapes in this crate yet.</li>'};
+$('chips').innerHTML=G.map(([k,l])=>`<button type="button" data-f="${k}" aria-pressed="${k==='all'}">${l}</button>`).join('');
+$('chips').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;filter=b.dataset.f;$('chips').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));draw()});
+const loadApi=()=>new Promise((res,rej)=>{if(window.Mixcloud)return res();const sc=document.createElement('script');sc.src='https://widget.mixcloud.com/media/js/widgetApi.js';sc.onload=res;sc.onerror=rej;document.head.appendChild(sc)});
+const feedUrl=k=>`https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&light=0&hide_artwork=1&autoplay=1&feed=${encodeURIComponent(k)}`;
+const play=async i=>{if(!mixes[i])return;cur=i;showTape(i);$('st').textContent='Loading…';const key=mixes[i].key;
+ if(!iframe){iframe=document.createElement('iframe');iframe.allow='autoplay; encrypted-media';iframe.title='Mixcloud player';iframe.src=feedUrl(key);$('mcw').textContent='';$('mcw').appendChild(iframe);
+  try{await loadApi();widget=Mixcloud.PlayerWidget(iframe);await widget.ready;
+   widget.events.play.on(()=>setPlay(true));widget.events.pause.on(()=>setPlay(false));
+   widget.events.progress.on((p,d)=>{$('lcd').textContent=`${ts(p)} / ${ts(d)}`});
+   widget.events.ended.on(()=>next(1));widget.events.error.on(()=>{$('st').textContent='This tape won’t play — skipping';setTimeout(()=>next(1),1500)});
+   widget.play().catch(()=>{});}catch(e){$('st').textContent='Press play in the Mixcloud bar below';}
+ }else if(widget){loadingKey=key;await widget.load(key,true);widget.play().catch(()=>{});}
+ else{iframe.src=feedUrl(key)}};
+const next=d=>{if(!view.length)return;let pos=view.indexOf(cur);pos=pos<0?0:(pos+d+view.length)%view.length;play(view[pos])};
+const toggle=()=>{if(cur<0)return play(view[0]??0);if(widget)widget.togglePlay();};
+$('pp').addEventListener('click',toggle);$('dpp').addEventListener('click',toggle);
+$('prev').addEventListener('click',()=>next(-1));$('next').addEventListener('click',()=>next(1));
+list.addEventListener('click',e=>{const b=e.target.closest('button');if(b)play(+b.dataset.i)});
+// VU needles
+const nl=$('nl'),nr=$('nr');let a=-45,b=-45;
+const vu=()=>{const tgtA=playing?-20+Math.random()*55:-45,tgtB=playing?-20+Math.random()*55:-45;a+=(tgtA-a)*.35;b+=(tgtB-b)*.35;nl.style.transform=`rotate(${a}deg)`;nr.style.transform=`rotate(${b}deg)`};
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches)setInterval(vu,110);
+// dock when the deck scrolls out of view
+let deckVisible=true;const updDock=()=>{dock.hidden=!(cur>=0&&!deckVisible&&(playing||widget))};
+new IntersectionObserver(es=>{deckVisible=es[0].isIntersecting;updDock()},{threshold:.15}).observe(unit);
+// load the crate: saved list first, then anything newer from Mixcloud
+const prep=m=>({...m,cats:cat(m)});
+fetch('data/mixes.json').then(r=>r.json()).then(d=>{const skip=new Set((d.exclude||[]).map(x=>`/${MC}/${x}/`));
+ mixes=d.mixes.filter(m=>!skip.has(m.key)).map(prep);draw();$('lt').textContent='Pick a tape';$('ls').textContent=`${mixes.length} mixes in the crate`;
+ const newest=mixes[0]?mixes[0].date:'0';
+ return fetch(`https://api.mixcloud.com/${MC}/cloudcasts/?limit=30`).then(r=>r.json()).then(api=>{
+  const fresh=(api.data||[]).filter(c=>c.created_time.slice(0,10)>newest&&c.audio_length>600&&!SKIP.test(c.name)&&!skip.has(c.key)&&!mixes.some(m=>m.key===c.key))
+   .map(c=>prep({key:c.key,name:c.name.trim(),date:c.created_time.slice(0,10),minutes:Math.round(c.audio_length/60),tags:(c.tags||[]).map(t=>t.name),art:(c.pictures&&(c.pictures.large||c.pictures.medium))||''}));
+  if(fresh.length){mixes=fresh.concat(mixes);draw();$('ls').textContent=`${mixes.length} mixes in the crate`}}).catch(()=>{})})
+ .catch(()=>{$('lt').textContent='The crate is on Mixcloud';$('ls').textContent='mixcloud.com/xsquadradio'});
+}
 document.getElementById('yr').textContent=new Date().getFullYear();
 // open links to other sites in a new tab so visitors keep kysii.com open
 const markExt=root=>root.querySelectorAll('a[href^="http"]').forEach(l=>{try{if(new URL(l.href).host!==location.host){l.target='_blank';l.rel='noopener noreferrer'}}catch(e){}});
