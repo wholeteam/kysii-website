@@ -542,7 +542,7 @@ const clean=n=>{let t=n.replace(/\s+/g,' ').trim();t=t.replace(/^(The )?Jammin'?
 const sub=m=>{const p=m.name.split('|')[1];return p?p.replace(/by Kysii/i,'').trim():''};
 const len=min=>min>=60?`${Math.floor(min/60)}h ${String(min%60).padStart(2,'0')}m`:`${min}m`;
 const ts=s=>{s=Math.max(0,Math.floor(s||0));const h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=s%60;return(h?h+':'+String(m).padStart(2,'0'):String(m).padStart(2,'0'))+':'+String(x).padStart(2,'0')};
-let mixes=[],view=[],cur=-1,filter='all',widget=null,iframe=null,playing=false,loadingKey=null;
+let errs=0,mixes=[],view=[],cur=-1,filter='all',widget=null,iframe=null,playing=false,loadingKey=null;
 const $=id=>document.getElementById(id);
 const unit=$('unit'),list=$('list'),dock=$('dock');
 const setPlay=p=>{playing=p;unit.classList.toggle('playing',p);
@@ -560,9 +560,9 @@ const feedUrl=k=>`https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1
 const play=async i=>{if(!mixes[i])return;cur=i;showTape(i);$('st').textContent='Loading…';const key=mixes[i].key;
  if(!iframe){iframe=document.createElement('iframe');iframe.allow='autoplay; encrypted-media';iframe.title='Mixcloud player';iframe.src=feedUrl(key);$('mcw').textContent='';$('mcw').appendChild(iframe);
   try{await loadApi();widget=Mixcloud.PlayerWidget(iframe);await widget.ready;
-   widget.events.play.on(()=>setPlay(true));widget.events.pause.on(()=>setPlay(false));
+   widget.events.play.on(()=>{errs=0;setPlay(true)});widget.events.pause.on(()=>setPlay(false));
    widget.events.progress.on((p,d)=>{$('lcd').textContent=`${ts(p)} / ${ts(d)}`});
-   widget.events.ended.on(()=>next(1));widget.events.error.on(()=>{$('st').textContent='This tape won’t play — skipping';setTimeout(()=>next(1),1500)});
+   widget.events.ended.on(()=>{errs=0;next(1)});widget.events.error.on(()=>{if(++errs>2){$('st').textContent='Mixcloud is having trouble — try again in a bit';return}$('st').textContent='This tape won’t play — skipping';setTimeout(()=>next(1),1500)});
    widget.play().catch(()=>{});}catch(e){$('st').textContent='Press play in the Mixcloud bar below';}
  }else if(widget){loadingKey=key;await widget.load(key,true);widget.play().catch(()=>{});}
  else{iframe.src=feedUrl(key)}};
