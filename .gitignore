@@ -71,3 +71,4 @@ node_modules/
 # downloaded site packages
 *.zip
 __pycache__/
+.ig_new_token

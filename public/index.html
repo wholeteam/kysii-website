@@ -501,6 +501,7 @@ dlg.addEventListener('click',e=>{if(e.target===dlg)closeP()});dlg.addEventListen
 
 const igFall=(G,url)=>{G.innerHTML=`<div class="igfall"><img src="img/portrait.webp" alt=""><div><b>@kickinitwithkysii</b><span>Talk, cooks and everyday life — catch my latest Reels on Instagram.</span></div><a class="btn solid" href="${url}">Watch on Instagram</a></div>`};
 fetch('data/instagram.json').then(r=>r.json()).then(d=>{const G=document.getElementById('igrid');
+ if(d.items&&d.items.length){G.className='reels';G.innerHTML=d.items.slice(0,6).map(m=>`<a class="reel" href="${esc(m.url)}" aria-label="Instagram Reel: ${esc(m.caption||'Watch on Instagram')}"><img class="ph" src="${esc(m.img)}" alt="" loading="lazy" onerror="this.style.display='none'"><span class="plat">${ic.ig}Reels</span><div class="play"></div><div class="meta">${esc(m.caption||'Watch on Instagram')}</div></a>`).join('');return}
  G.innerHTML=d.reels.slice(0,3).map(c=>`<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/${esc(c)}/" data-instgrm-version="14"><a class="igskel" href="https://www.instagram.com/reel/${esc(c)}/">Watch on Instagram</a></blockquote>`).join('');
  const fail=()=>{if(!G.querySelector('iframe'))igFall(G,d.url)};
  const sc=document.createElement('script');sc.async=true;sc.src='https://www.instagram.com/embed.js';
