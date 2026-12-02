@@ -9,5 +9,50 @@
   "DgRmAswxzBr",
   "DgQQyiyRaCl"
  ],
- "note": "Paste the code from any reel link (instagram.com/reel/CODE/) to change what shows. First 3 show on the site."
+ "note": "Paste the code from any reel link (instagram.com/reel/CODE/) to change what shows. First 3 show on the site.",
+ "items": [
+  {
+   "id": "18120714089093518",
+   "url": "https://www.instagram.com/reel/Dgac4ghRyBT/",
+   "caption": "🎧 New Look. New Player. Same Dope Vibes!",
+   "img": "img/ig/18120714089093518.webp",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "18100950257553038",
+   "url": "https://www.instagram.com/reel/DgZHssjRoPZ/",
+   "caption": "☕ SNEAK PEEK: Café Bartique is growing!",
+   "img": "img/ig/18100950257553038.webp",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "18118407839033586",
+   "url": "https://www.instagram.com/reel/DgY--ZlR8jT/",
+   "caption": "Ever wish you could take the café vibe home with you? 🎶☕",
+   "img": "img/ig/18118407839033586.webp",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "18115582421136206",
+   "url": "https://www.instagram.com/reel/DgT0gMQRlpX/",
+   "caption": "Wrestling Fandom Has Officially Gone Too Far!",
+   "img": "img/ig/18115582421136206.webp",
+   "date": "2026-11-29"
+  },
+  {
+   "id": "18126926905820007",
+   "url": "https://www.instagram.com/reel/DgRmAswxzBr/",
+   "caption": "Jay Bay Animal Is OUTTA CONTROL! 🤣 WTF Did I Just Watch?!",
+   "img": "img/ig/18126926905820007.webp",
+   "date": "2026-11-28"
+  },
+  {
+   "id": "18113880089193127",
+   "url": "https://www.instagram.com/reel/DgQQyiyRaCl/",
+   "caption": "Juicy Smoked Leg of Lamb on the Big Green Egg | 275° to 145° Perfection",
+   "img": "img/ig/18113880089193127.webp",
+   "date": "2026-11-27"
+  }
+ ],
+ "updated": "2026-12-02T04:42Z"
 }
