@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T12:38Z",
+ "updated": "2026-12-19T05:05Z",
  "channels": {
   "kickin": {
    "name": "Kickin' It With Kysii",
@@ -7,6 +7,11 @@
    "url": "https://www.youtube.com/@kysiishow",
    "id": "UC_nFqXmSUME582MENQNCJIg",
    "videos": [
+    {
+     "id": "W8c-gsHoIp8",
+     "title": "Cyberattacks on America’s Power Grid? We Are NOT Ready!",
+     "published": "2026-12-19T00:16:52+00:00"
+    },
     {
      "id": "PsF7Bu6xUKM",
      "title": "Baptized At Juicy Crab in Atlanta! Gotta Do Better!! 🫪😆",
@@ -41,11 +46,6 @@
      "id": "gFv0iWFRnSE",
      "title": "My Top 5 TV Series of ALL TIME! Did I Get It Wrong? 👀🔥",
      "published": "2026-12-14T02:23:17+00:00"
-    },
-    {
-     "id": "i_nJsG_Topo",
-     "title": "Watch How Fast the Narrative Flips 🤔",
-     "published": "2026-12-13T04:53:42+00:00"
     }
    ]
   },
