@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T05:58Z",
+ "updated": "2026-12-24T13:46Z",
  "channels": {
   "kickin": {
    "name": "Kickin' It With Kysii",
@@ -7,6 +7,11 @@
    "url": "https://www.youtube.com/@kysiishow",
    "id": "UC_nFqXmSUME582MENQNCJIg",
    "videos": [
+    {
+     "id": "pQEAPvoTfx4",
+     "title": "They Caught The WRONG Goat On That Day! 😂🐐",
+     "published": "2026-12-24T01:05:39+00:00"
+    },
     {
      "id": "Z6qVSWlcErA",
      "title": "He Didn't Remember His Opponent!",
@@ -41,11 +46,6 @@
      "id": "W8c-gsHoIp8",
      "title": "Cyberattacks on America’s Power Grid? We Are NOT Ready!",
      "published": "2026-12-19T00:16:52+00:00"
-    },
-    {
-     "id": "PsF7Bu6xUKM",
-     "title": "Baptized At Juicy Crab in Atlanta! Gotta Do Better!! 🫪😆",
-     "published": "2026-12-17T06:04:39+00:00"
     }
    ]
   },
