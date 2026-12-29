@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T22:23Z",
+ "updated": "2026-12-29T19:55Z",
  "channels": {
   "kickin": {
    "name": "Kickin' It With Kysii",
@@ -7,6 +7,11 @@
    "url": "https://www.youtube.com/@kysiishow",
    "id": "UC_nFqXmSUME582MENQNCJIg",
    "videos": [
+    {
+     "id": "Fvsz2bKOLkY",
+     "title": "Was Cuba REALLY a Threat to America? 👀",
+     "published": "2026-12-29T18:38:58+00:00"
+    },
     {
      "id": "Opa-RHhBGSg",
      "title": "She Silently Asked for Help… Would YOU Have Noticed? 😳",
@@ -41,11 +46,6 @@
      "id": "o1pEmwyi5O4",
      "title": "Scammer Gets Pranked! #karma",
      "published": "2026-12-22T02:42:13+00:00"
-    },
-    {
-     "id": "c8AbX6eqsUc",
-     "title": "AI Got Caught Lying… But Was It Intentional?",
-     "published": "2026-12-21T05:57:52+00:00"
     }
    ]
   },
