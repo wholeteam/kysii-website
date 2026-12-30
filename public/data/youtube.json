@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T06:14Z",
+ "updated": "2026-12-30T14:19Z",
  "channels": {
   "kickin": {
    "name": "Kickin' It With Kysii",
@@ -7,6 +7,11 @@
    "url": "https://www.youtube.com/@kysiishow",
    "id": "UC_nFqXmSUME582MENQNCJIg",
    "videos": [
+    {
+     "id": "ieNV60Dyho8",
+     "title": "Out Of Control! Crossing The Line With AI!",
+     "published": "2026-12-29T22:28:57+00:00"
+    },
     {
      "id": "Fvsz2bKOLkY",
      "title": "Was Cuba REALLY a Threat to America? 👀",
@@ -41,11 +46,6 @@
      "id": "iugJWvkh7Ds",
      "title": "Bro Put Somebody Else’s Dog on Mute! 😂🐶",
      "published": "2026-12-22T04:15:28+00:00"
-    },
-    {
-     "id": "o1pEmwyi5O4",
-     "title": "Scammer Gets Pranked! #karma",
-     "published": "2026-12-22T02:42:13+00:00"
     }
    ]
   },
